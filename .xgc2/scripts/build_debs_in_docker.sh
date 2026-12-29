@@ -150,7 +150,8 @@ docker run --rm --pull=never --network=none --no-healthcheck "${run_args[@]}" \
           --path-exclude="/usr/share/doc/*" --path-include="/usr/share/doc/*/copyright" -i "$deb"
         "$tools/check_installed_packages.sh" "$installed"
       else
-        apt-get install -y --no-download --no-remove "$deb"
+        dpkg -i "$deb"
+        apt-get check
         "$tools/check_installed_packages.sh"
       fi
     fi

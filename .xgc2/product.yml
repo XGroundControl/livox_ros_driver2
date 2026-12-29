@@ -1,7 +1,7 @@
 schema: xgc2.product.v1
 id: livox-ros-driver2
 name: Livox ROS Driver 2
-version: 1.2.6-8
+version: 1.2.6-9
 kind: ros1-apt
 summary: ROS1 Noetic package for Livox ROS Driver 2.
 ros:
@@ -48,4 +48,4 @@ release:
   workflow: release.yml
   ci_workflow: ci.yml
   apt_versions:
-    focal: 1.2.6-8
+    focal: 1.2.6-9
