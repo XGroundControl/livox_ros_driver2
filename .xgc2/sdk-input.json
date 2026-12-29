@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "9fe861a9e8f4ebe6ab1ba5597dbb9c8a2ab0012e04e786f97d071023e4ee6bd0",
+  "commit": "c0796f04c143143899c87a773d9f6b7136453c0b",
+  "driver_notices": {
+    "3rdparty/rapidjson/license.txt": "a140e5d46fe734a1c78f1a3c3ef207871dd75648be71fdda8e309b23ab8b1f32",
+    "LICENSE.txt": "5d965fd1439196751d5ccad8064a51dafdb2d88548174bb5516d393c7a4c0717",
+    "LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt": "8ef0acc5959c711a21a16006d3d2d4a5bd6a99ef738a511087cbb67c9fef90e2",
+    "NOTICE": "7f6959b48f0b389a57f4c0b47ad6e999496bf1f86b9147d154f044d829b0b8a2"
+  },
+  "repository": "Livox-SDK/Livox-SDK2",
+  "ros_package": "livox_ros_driver2",
+  "sdk_header_notices": {
+    "3rdparty/FastCRC/FastCRCsw.cpp": 23,
+    "3rdparty/spdlog/spdlog/fmt/bundled/format.h": 26
+  },
+  "sdk_notices": [
+    "3rdparty/FastCRC/LICENSE.md",
+    "3rdparty/rapidjson/license.txt",
+    "3rdparty/spdlog/LICENSE",
+    "3rdparty/spdlog/spdlog/fmt/bundled/LICENSE.rst",
+    "LICENSE.txt"
+  ],
+  "static_library": "liblivox_lidar_sdk_static.a"
+}
