@@ -1,0 +1,15 @@
+Livox ROS Driver 2 for ROS Noetic
+
+Upstream source: https://github.com/Livox-SDK/livox_ros_driver2
+The Livox driver retains its MIT terms and original notices in LICENSE.txt.
+RapidJSON terms are in 3rdparty/rapidjson/license.txt.
+The ROS2 examples use a relative sample recording path.
+The ROS1 build selects a prebuilt static SDK and verifies its source.
+See .xgc2/sdk-input.json for the SDK revision and notice inventory.
+The Debian copyright file includes the linked SDK notices.
+
+Copyright 2026 XGC-Team contributors.
+LicenseRef-XGC-NonCommercial-1.0 applies only to the new XGC SDK
+verification tool, release checks, packaging and workflow additions.
+The driver, SDK, vendor code, original notices and previously licensed
+material retain their respective licenses and permissions.
