@@ -96,7 +96,7 @@ Version: ${VERSION}
 Section: misc
 Priority: optional
 Architecture: ${ARCH}
-Maintainer: XGroundControl <apt@xgroundcontrol.com>
+Maintainer: XGroundControl Maintainers <apt@xgroundcontrol.com>
 Depends: libapr1, ros-noetic-message-runtime, ros-noetic-pcl-ros, ros-noetic-rosbag, ros-noetic-roscpp, ros-noetic-rospy, ros-noetic-sensor-msgs, ros-noetic-std-msgs
 Description: Livox ROS Driver 2 for ROS Noetic
  ROS1 driver node, launch files, configuration, and custom messages for

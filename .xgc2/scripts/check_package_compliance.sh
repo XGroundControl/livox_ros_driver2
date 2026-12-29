@@ -39,4 +39,5 @@ grep -q "install(DIRECTORY config/" "${REPO_ROOT}/CMakeLists.txt"
 grep -q "workflow_dispatch:" "${REPO_ROOT}/.github/workflows/release.yml"
 
 python3 -B "${REPO_ROOT}/.xgc2/tests/test_sdk.py"
+python3 -B "${REPO_ROOT}/.xgc2/tests/test_maintainer.py"
 echo "Package compliance check passed"
